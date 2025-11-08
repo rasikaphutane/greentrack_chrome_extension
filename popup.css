@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 250px;
+  padding: 10px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+#stats p {
+  margin: 5px 0;
+}
+
+#tipBox {
+  margin-top: 15px;
+  padding: 8px;
+  background: #e6f7e9;
+  border-radius: 8px;
+  font-size: 14px;
+}
